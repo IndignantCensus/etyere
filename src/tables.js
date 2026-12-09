@@ -259,7 +259,7 @@ const roma_table_2 = {
   ずぃ: ["zwi", "zuli", "zuxi", "zulyi", "zuxyi"],
   ずぅ: ["zwu", "zulu", "zuxu"],
   ずぇ: ["zwe", "zule", "zuxe", "zulye", "zuxye"],
-  ずぉ: ["zwa", "zula", "zuxa"],
+  ずぉ: ["zwo", "zulo", "zuxo"],
   ちゃ: ["tya", "cha", "cya", "tilya", "tixya", "chilya", "chixya"],
   ちぃ: [
     "tyi",
